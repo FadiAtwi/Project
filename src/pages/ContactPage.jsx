@@ -23,7 +23,7 @@ export default function ContactPage() {
           </div>
           <div>
             <h2>{plan ? `Ask about ${plan.name}.` : 'Write an inquiry.'}</h2>
-            <p id="contact-note" className="form-note">Preview form. Submissions stay in this browser session.</p>
+            <p id="contact-note" className="form-note">This demo checks your inquiry on this device.</p>
             <form
               className="contact-form"
               aria-describedby="contact-note"
@@ -52,7 +52,7 @@ export default function ContactPage() {
               </div>
               <div><button type="submit" className="btn btn-ink">Preview inquiry <span aria-hidden="true">→</span></button></div>
             </form>
-            <div role="status" aria-live="polite">{submitted && <p className="status-banner">Your inquiry passed validation. This preview keeps it on your device.</p>}</div>
+            <div role="status" aria-live="polite">{submitted && <p className="status-banner">Your inquiry passed validation. No message was sent.</p>}</div>
           </div>
         </div>
       </section>

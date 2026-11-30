@@ -179,6 +179,10 @@ button:disabled { cursor: default; }
 .info-split p:not(.eyebrow) { color: var(--muted); margin-top: .8rem; max-width: 48ch; }
 .info-split .text-link { margin-top: 1rem; }
 .info-split .text-link:first-child { margin: 0 0 1.1rem; }
+.research-list > li { display: grid; gap: .7rem; }
+.research-list h3 { font-size: 1.8rem; }
+.research-list p { color: var(--muted); }
+.research-links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
 .line-list > div { display: flex; justify-content: space-between; gap: 1rem; padding: .95rem 0; border-top: 1px solid var(--line); }
 .line-list > div:last-child, .ruled-list > li:last-child, .step-list > li:last-child { border-bottom: 1px solid var(--line); }
 .line-list dd { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
@@ -204,6 +208,7 @@ button:disabled { cursor: default; }
 .plan-card:last-child { border-inline-end: 1px solid var(--line); }
 .plan-card:nth-child(2) { background: #e3d9ca; }
 .plan-card > p:not(.eyebrow) { color: var(--muted); }
+.plan-price strong { color: var(--ink); font: 800 3rem/.9 var(--display); }
 .plan-card ul { width: 100%; list-style: none; padding: 0; margin-block: .15rem .65rem; }
 .plan-card li { padding-block: .65rem; border-top: 1px solid var(--line); font-size: .91rem; }
 .plan-card .btn { margin-top: auto; width: 100%; }

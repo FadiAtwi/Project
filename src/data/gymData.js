@@ -285,17 +285,17 @@ export const SAMPLE_WEEK_SESSIONS = [
 
 export const MEMBERSHIPS = [
   {
-    id: 'open-gym', name: 'Open Gym', tag: 'Independent training',
+    id: 'open-gym', name: 'Open Gym', tag: 'Independent training', monthlyPrice: 29,
     bestFor: 'For members who bring their own strength or conditioning program.',
     includes: ['Strength Floor and Cardio Zone access', 'Train during all club hours', 'Complimentary Intro Visit available'],
   },
   {
-    id: 'class-pass', name: 'Class Pass', tag: 'Open gym + classes',
+    id: 'class-pass', name: 'Class Pass', tag: 'Open gym + classes', monthlyPrice: 49,
     bestFor: 'For members who want a couple of coached sessions each week.',
     includes: ['Everything in Open Gym', 'Eight group classes per month', 'Book across all four class formats'],
   },
   {
-    id: 'all-access', name: 'All Access', tag: 'Classes + coaching',
+    id: 'all-access', name: 'All Access', tag: 'Classes + coaching', monthlyPrice: 69,
     bestFor: 'For regular group training with time set aside to review your progress.',
     includes: ['Everything in Open Gym', 'Unlimited group classes', 'One 25-minute coaching check-in per month'],
   },

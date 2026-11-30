@@ -29,6 +29,7 @@ function ClubFooter() {
             <h2>Explore</h2>
             <ul>
               {primaryLinks.map(([to, label]) => <li key={to}><Link to={to}>{label}</Link></li>)}
+              <li><Link to="/project-research">Project research</Link></li>
             </ul>
           </div>
           <div>

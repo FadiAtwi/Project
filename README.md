@@ -9,7 +9,7 @@ npm run build
 npm run preview
 ```
 
-The Vercel rewrite keeps direct links and refreshes working on nested pages. The timetable uses a sample week and saves reservations in the current browser. The inquiry form runs locally. Membership prices, confirmed contact details and the final logo are pending.
+The Vercel rewrite keeps direct links and refreshes working on nested pages. The timetable uses a sample week and saves reservations in the current browser. The inquiry form validates entries locally. REP ROOM is fictional, and its membership prices are sample amounts in USD.
 
 ## Branding and photography
 
@@ -26,6 +26,8 @@ The following temporary JPEGs are stored in `public/images/`. They were created 
 - `mobility.jpg` — Editorial picture of seated hip mobility practice, with amber sidelight and a coach in the background.
 
 ## Design references
+
+The site's Project Research page (`/project-research`) explains how Fitness Zone, 180 Gym & Spa, PureGym, Barry’s, and ClassPass informed the visitor flow, training pages, plan comparison, and schedule.
 
 - [Equinox](https://www.equinox.com/) informed the dedicated training pages and prominent club-visit action.
 - [Third Space City](https://www.thirdspace.london/clubs/city/) informed facility pages with concrete equipment and visit details.
