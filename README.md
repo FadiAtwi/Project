@@ -1,15 +1,38 @@
 # REP ROOM Beirut
 
-A multi-page React, Vite and React Router website for an independent strength and conditioning club.
+A responsive React website for a fictional strength and conditioning club in Beirut. Visitors can explore the gym, compare memberships, filter a sample timetable, and save or cancel a class or complimentary intro visit in the current browser.
+
+## Run locally
+
+Install Node.js 22 or later and run these commands from the repository root.
 
 ```sh
-npm install
+npm ci
 npm run dev
+```
+
+Use the local URL that Vite prints. To check the production build locally, stop the dev server and run the following commands.
+
+```sh
 npm run build
 npm run preview
 ```
 
 The Vercel rewrite keeps direct links and refreshes working on nested pages. The timetable uses a sample week and saves reservations in the current browser. The inquiry form validates entries locally. REP ROOM is fictional, and its membership prices are sample amounts in USD.
+
+## Screenshots
+
+### Desktop home
+
+![REP ROOM homepage showing the gym hero and first-visit action](docs/screenshots/home-desktop.jpg)
+
+### Membership comparison
+
+![The Open Gym, Class Pass and All Access cards with monthly USD prices](docs/screenshots/memberships-desktop.jpg)
+
+### Mobile booking
+
+<img src="docs/screenshots/booking-mobile.jpg" alt="Mobile timetable with filters, a saved booking confirmation and the option to manage that booking" width="330">
 
 ## Branding and photography
 
